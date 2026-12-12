@@ -10,7 +10,7 @@ TV Idle Dimmer снижает яркость статичных элементо
 
 ## Установка
 
-1. Скачайте [APK версии 0.4](https://github.com/almirus/tv-idle-dimmer/raw/refs/heads/main/youtube-overlay.apk) и установите его на приставку. При подключённой ADB можно выполнить:
+1. Скачайте [APK](https://github.com/almirus/tv-idle-dimmer/raw/refs/heads/main/youtube-overlay.apk) и установите его на приставку. При подключённой ADB можно выполнить:
 
    ```sh
    adb install -r youtube-overlay.apk

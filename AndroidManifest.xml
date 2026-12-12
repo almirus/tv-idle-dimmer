@@ -1,5 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="local.youtubeoverlay" android:versionCode="4" android:versionName="0.4">
+    package="local.youtubeoverlay" android:versionCode="5" android:versionName="0.5">
     <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="34" />
     <application android:label="TV Idle Dimmer" android:allowBackup="false">
         <service android:name=".OverlayService" android:exported="true"
